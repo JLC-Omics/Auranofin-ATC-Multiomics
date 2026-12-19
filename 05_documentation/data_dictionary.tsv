@@ -1,0 +1,36 @@
+table	field	meaning
+sample_metadata	sample_id	Exact expression column label
+sample_metadata	group	AUF or Control
+sample_metadata	treatment	Auranofin (AUF) or dimethyl sulfoxide (DMSO)
+sample_metadata	cell_line	Human CAL-62 anaplastic thyroid carcinoma cells
+sample_metadata	dose	Auranofin concentration in micromolar units. Zero denotes DMSO vehicle alone.
+sample_metadata	treatment_time	Exposure duration in hours
+sample_metadata	replicate	Biological replicate index within group
+sample_metadata	replicate_type	Biological
+sample_metadata	notes	Author-confirmed sample description
+CAL62_gene_counts	geneID	Provider feature identifier, including Novel IDs
+CAL62_gene_counts	AUF_1 to C_3	Six nonnegative integer gene-level counts
+CAL62_FPKM_annotated	geneID	Join key shared with the count table
+CAL62_FPKM_annotated	AUF_1 to C_3	Provider fragments per kilobase per million mapped fragments
+CAL62_FPKM_annotated	chromosome, start, end, length	Provider genomic annotation, with coordinates and length in bases
+CAL62_FPKM_annotated	Gene type, Gene name, Gene description	Original annotations. Preserve the provider markers - and #N/A.
+sequencing_QC	Sample	Library identifier
+sequencing_QC	Raw Reads, Clean Reads	Read counts before and after filtering
+sequencing_QC	Raw Bases, Clean Bases	Bases before and after filtering in provider units (G)
+sequencing_QC	Error Rate, Q20, Q30, GC Content	Provider percentages for error, quality thresholds and GC content
+alignment_statistics	Sample name	Metric name for each row. Sample IDs appear in the header.
+alignment_statistics	AUF_1 to C_3	Individual read counts, with percentages where supplied
+TIN_summary	SAMPLE	Library identifier
+TIN_summary	TIN(mean), TIN(median), TIN(stdev)	Provider summary of transcript integrity numbers
+sample_correlation_R2	R^2	Row identifier. Columns are sample IDs and entries are reported R-squared values.
+CAL62_expression_matrix	ensembl_id_raw, ensembl_id_clean	Representative feature ID before and after ID cleaning
+CAL62_expression_matrix	gene_symbol	Study label and key to the tested-gene table
+CAL62_expression_matrix	AUF_1 to C_3	Normalized study expression before log2(x + 1)
+CAL62_limma_all_tested_genes	gene	Gene symbol used for testing
+CAL62_limma_all_tested_genes	logFC	Mean log2(x + 1) with AUF minus mean log2(x + 1) with DMSO
+CAL62_limma_all_tested_genes	AveExpr	Average log2(x + 1) across six samples
+CAL62_limma_all_tested_genes	t	Moderated t statistic
+CAL62_limma_all_tested_genes	P.Value	Two-sided unadjusted P value
+CAL62_limma_all_tested_genes	adj.P.Val	Benjamini-Hochberg adjusted P value across tested genes
+CAL62_limma_all_tested_genes	B	limma log-odds of differential expression
+CAL62_limma_all_tested_genes	ensembl_id	Representative cleaned Ensembl ID

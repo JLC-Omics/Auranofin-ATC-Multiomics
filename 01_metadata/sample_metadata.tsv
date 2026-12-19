@@ -1,0 +1,7 @@
+sample_id	group	treatment	cell_line	dose	treatment_time	replicate	replicate_type	notes
+AUF_1	AUF	AUF	CAL-62	1uM	24h	1	biological	Author-confirmed; CAL-62 treated with Auranofin 1 μM for 24 h
+AUF_2	AUF	AUF	CAL-62	1uM	24h	2	biological	Author-confirmed; CAL-62 treated with Auranofin 1 μM for 24 h
+AUF_3	AUF	AUF	CAL-62	1uM	24h	3	biological	Author-confirmed; CAL-62 treated with Auranofin 1 μM for 24 h
+C_1	Control	DMSO	CAL-62	0	24h	1	biological	Author-confirmed; CAL-62 DMSO control; raw data column C_1
+C_2	Control	DMSO	CAL-62	0	24h	2	biological	Author-confirmed; CAL-62 DMSO control; raw data column C_2
+C_3	Control	DMSO	CAL-62	0	24h	3	biological	Author-confirmed; CAL-62 DMSO control; raw data column C_3
