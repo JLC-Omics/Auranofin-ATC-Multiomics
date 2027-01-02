@@ -9,6 +9,8 @@ The provider report describes paired-end Illumina sequencing of six CAL-62 libra
 | [Transcript integrity](TIN_summary.tsv) | Mean, median and standard deviation of the provider's transcript integrity number (TIN). Match by sample name because the row order differs. |
 | [Sample correlation](sample_correlation_R2.tsv) | The provider labels this matrix R². Its original scale has been retained. |
 
-Provider Q30 ranges from 91.46% to 93.00%. Total alignment rates range from 96.62% to 97.19%. These figures summarize the original processing. Without the reads, they cannot be recalculated independently.
+Provider Q30 ranges from 91.46% to 93.00%. Total alignment rates range from 96.62% to 97.19%. These figures summarize the original processing.
+
+The original FASTQ files for all six CAL-62 samples were recovered and submitted to GEO. The GEO record remains private pending public release.
 
 The delivered reference filenames mention GRCh38 and annotation release 100. Filenames alone do not identify the exact alignment index or the annotation used in subsequent gene-symbol aggregation.

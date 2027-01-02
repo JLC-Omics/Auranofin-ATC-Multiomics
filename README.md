@@ -33,6 +33,10 @@ Strong response requires a Benjamini–Hochberg adjusted P value below 0.05 and 
 
 ## Availability and limits
 
-The six original FASTQ files are no longer available. No read alignments were located in the retained delivery. The available tables support downstream analysis. Repeating read-level quality checks, alignment and quantification would require the missing reads. The complete historical gene mapping and aggregation procedure could not be recovered.
+We recovered the original FASTQ files for all six CAL-62 samples and submitted them to the NCBI Gene Expression Omnibus (GEO). The GEO record remains private pending public release.
+
+The [processed CAL-62 expression matrix](02_RNAseq/03_analysis_input/CAL62_expression_matrix.tsv) and the [R code](04_analysis_code/reproduce_S1a.R) used to reproduce the differential expression results in Table S1a are publicly available in this repository.
+
+No read alignments were located in the retained delivery. The complete historical gene mapping and aggregation procedure could not be recovered.
 
 [Data availability](DATA_AVAILABILITY.md) · [Column definitions](05_documentation/data_dictionary.tsv) · [File origins](05_documentation/file_manifest.tsv) · [SHA-256 checksums](checksums.sha256)
