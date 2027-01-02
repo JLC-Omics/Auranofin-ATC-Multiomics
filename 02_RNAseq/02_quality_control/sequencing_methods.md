@@ -11,6 +11,6 @@ The provider report describes paired-end Illumina sequencing of six CAL-62 libra
 
 Provider Q30 ranges from 91.46% to 93.00%. Total alignment rates range from 96.62% to 97.19%. These figures summarize the original processing.
 
-The original FASTQ files for all six CAL-62 samples were recovered and submitted to GEO. The GEO record remains private pending public release.
+The RNA-seq data for all six CAL-62 samples have been deposited in the NCBI Gene Expression Omnibus (GEO). The submission includes raw sequencing reads (FASTQ files), gene-level counts and FPKM values. The GEO record is currently under embargo.
 
 The delivered reference filenames mention GRCh38 and annotation release 100. Filenames alone do not identify the exact alignment index or the annotation used in subsequent gene-symbol aggregation.
