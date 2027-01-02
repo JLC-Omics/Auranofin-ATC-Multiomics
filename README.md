@@ -33,7 +33,7 @@ Strong response requires a Benjamini–Hochberg adjusted P value below 0.05 and 
 
 ## Availability and limits
 
-The RNA-seq data for all six CAL-62 samples have been deposited in the NCBI Gene Expression Omnibus (GEO). The submission includes raw sequencing reads (FASTQ files), gene-level counts and FPKM values. The GEO record is currently under embargo.
+The RNA-seq data for all six CAL-62 samples have been deposited in the NCBI Gene Expression Omnibus (GEO) under accession number [GSE362489](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE362489). The submission includes raw sequencing reads (FASTQ files), gene-level counts and FPKM values.
 
 The [processed CAL-62 expression matrix](02_RNAseq/03_analysis_input/CAL62_expression_matrix.tsv) and the [R code](04_analysis_code/reproduce_S1a.R) used to reproduce the differential expression results in Table S1a are publicly available in this repository.
 

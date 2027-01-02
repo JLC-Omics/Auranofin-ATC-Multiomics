@@ -8,7 +8,7 @@ The counts and FPKM values are **processed gene-level data**. Counts allow an in
 
 ## GEO submission and remaining limitations
 
-The RNA-seq data for all six CAL-62 samples have been deposited in the NCBI Gene Expression Omnibus (GEO). The submission includes raw sequencing reads (FASTQ files), gene-level counts and FPKM values. The GEO record is currently under embargo.
+The RNA-seq data for all six CAL-62 samples have been deposited in the NCBI Gene Expression Omnibus (GEO) under accession number [GSE362489](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE362489). The submission includes raw sequencing reads (FASTQ files), gene-level counts and FPKM values.
 
 The retained delivery contains no SAM, BAM or CRAM files.
 
